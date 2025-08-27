@@ -51,7 +51,6 @@ export const DrawWithHtml: FC = () => {
 							style={{
 								width: size?.width,
 								height: size?.height,
-								// backgroundColor: "#333",
 								position: "relative",
 								overflow: "hidden",
 							}}

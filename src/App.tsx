@@ -8,7 +8,6 @@ import { MeasureImage } from "./pages/measure-image";
 import { YogaAndKonva } from "./pages/YogaAndKonva";
 import { BinpackingSvg } from "./pages/BinpackingSvg";
 import { GraphLayouts } from "./pages/GraphLayouts";
-import { DrawWithHtmlCulling } from "./pages/DrawWithHtmlCulling";
 
 export const App: FC = () => {
 	const search = useSearch();
@@ -32,7 +31,13 @@ export const App: FC = () => {
 				<Route
 					path="/"
 					component={() => (
-						<ul>
+						<ul
+							style={{
+								fontSize: 36,
+								lineHeight: 2,
+								listStyle: "none",
+							}}
+						>
 							<li>
 								<Link to="/draw-with-html">Draw with html</Link>
 							</li>
@@ -57,9 +62,6 @@ export const App: FC = () => {
 							<li>
 								<Link to="/graph-layouts">Graph Layouts</Link>
 							</li>
-							<li>
-								<Link to="/draw-with-html-culling">Draw with html culling</Link>
-							</li>
 						</ul>
 					)}
 				/>
@@ -71,7 +73,6 @@ export const App: FC = () => {
 				<Route path="/yoga-and-konva" component={YogaAndKonva} />
 				<Route path="/binpacking-svg" component={BinpackingSvg} />
 				<Route path="/graph-layouts" component={GraphLayouts} />
-				<Route path="/draw-with-html-culling" component={DrawWithHtmlCulling} />
 				<Route component={() => <div>404</div>} />
 			</Switch>
 		</>
